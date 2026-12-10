@@ -21,7 +21,7 @@
   </description>
   <screenshots>
     <screenshot type="default">
-      <image type="source">https://quassel-irc.org/files/images/snapshot13.png</image>
+      <image type="source">https://raw.githubusercontent.com/flathub/org.quassel_irc.QuasselClient/9b13dbd3709a360ed85f38fcacac1f19c4bd56eb/snapshot13.png</image>
       <caption>Chat view with dark theme</caption>
     </screenshot>
   </screenshots>
